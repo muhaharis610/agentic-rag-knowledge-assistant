@@ -1,0 +1,10 @@
+langchain
+langgraph
+langchain-core
+langchain-text-splitters
+langchain-google-genai
+rank-bm25
+numpy
+pypdf
+python-dotenv
+gradio
